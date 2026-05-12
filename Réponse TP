@@ -1,1 +1,29 @@
+Différence entre Git et GitHub
+Git 
+Outil en ligne de commande (local)
+Gère le versionnement du code
+Fonctionne sans Internet
+Github
+Plateforme en ligne (cloud)
+Héberge les dépôts Git
+Nécessite une connexion Internet pour interagir avec les dépôts distants
+À quoi sert git init ?
+git init crée un dépôt Git vide dans le dossier courant.
+C’est la première commande à taper pour commencer à versionner un projet localement.
+Commande pour envoyer un projet sur GitHub
+git push -u origin main
+Pourquoi utilise-t-on les branches ?
+Les branches permettent de :
+Travailler sur une fonctionnalité sans toucher à la version stable (souvent main ou master)
+Tester des idées de façon isolée
+Faciliter le travail en équipe (chacun sa branche)
+Préparer des versions (branche dev, feature-x, hotfix)
+Commande pour voir l’historique des commits
+bash
+git log
+Autres variantes utiles :
+
+bash
+git log --oneline       # version compacte
+git log --graph --all   # vue graphique des branches
 
